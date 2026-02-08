@@ -2,9 +2,6 @@
 
 A full-stack AI agent micro-frontend workspace that helps job seekers generate monetizable career outputs — tailored resumes, cold outreach emails, interview prep kits, ## 🔗 Profile Integration
 
-### GitHub
-- P## 💰 Monetization
-
 ### Pricing Tiers (via Polar.sh)
 
 | Plan | Price | Features |
